@@ -16,7 +16,7 @@
 
 module github.com/apache/arrow/go/parquet
 
-go 1.15
+go 1.25
 
 require (
 	github.com/andybalholm/brotli v1.0.1
@@ -24,12 +24,19 @@ require (
 	github.com/apache/thrift/lib/go/thrift v0.0.0-20210120171102-e27e82c46ba4
 	github.com/golang/snappy v0.0.3
 	github.com/klauspost/asmfmt v1.2.3
-	github.com/klauspost/compress v1.11.12
+	github.com/klauspost/compress v1.20.2
 	github.com/minio/asm2plan9s v0.0.0-20200509001527-cdd76441f9d8
 	github.com/minio/c2goasm v0.0.0-20190812172519-36a3d3bbc4f3
 	github.com/stretchr/testify v1.7.0
 	golang.org/x/exp v0.0.0-20210220032938-85be41e4509f
-	golang.org/x/sys v0.0.0-20210309074719-68d13333faf2
+	golang.org/x/sys v0.0.0-20220412211240-33da011f77ad
 	golang.org/x/xerrors v0.0.0-20200804184101-5ec99f83aff1
 	gonum.org/v1/gonum v0.8.2
+)
+
+require (
+	github.com/davecgh/go-spew v1.1.0 // indirect
+	github.com/google/flatbuffers v1.11.0 // indirect
+	github.com/pmezard/go-difflib v1.0.0 // indirect
+	gopkg.in/yaml.v3 v3.0.0-20200313102051-9f266ea9e77c // indirect
 )
